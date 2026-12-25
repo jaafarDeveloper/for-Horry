@@ -1,7 +1,7 @@
 body {
     margin: 0;
     padding: 0;
-    background-image: url(back.jpeg);
+    background-image: url(photo/back.jpeg);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -17,7 +17,7 @@ body {
     height: 350px;
 
     width: 250px; 
-    background-image: url(letter-off.png);
+    background-image: url(photo/letter-off.png);
     background-size: contain;
     background-position: center;
     background-repeat: no-repeat;
@@ -37,7 +37,7 @@ body {
 
  } 
  .img-0ff:hover{
-    background-image: url(letter-on.png);
+    background-image: url(photo/letter-on.png);
     transform: translateY(-30px);
         height: 270px;
         width: 170px; 

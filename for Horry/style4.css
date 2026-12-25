@@ -6,7 +6,7 @@
 .cointainer{
     position: relative;
     min-height: 100vh;
-    background-image: url(back.jpeg);
+    background-image: url(photo/back.jpeg);
 }
  
 h1 {
